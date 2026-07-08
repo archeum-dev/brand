@@ -1,4 +1,7 @@
-# archeum-assets
+
+<img width="100%" alt="banner" src="https://github.com/user-attachments/assets/018ae80b-f20f-4608-91c9-f0e5c582534b" />
+
+# Brand Assets
 
 Shared brand assets for the Archeum project. Consumed as a git submodule
 by every Archeum repo that ships branded imagery (the apps, the website,

@@ -17,7 +17,29 @@ apps/archeum/    Archeum app-specific brand: launcher icon layers,
 apps/social/     Social app-specific brand: the cyan sphere icon and its
                  variants (grayscale / monochrome / nobg / glow / padded),
                  plus the Social wordmark and hover states.
+badges/          The weightless-app badge as SVG (below).
 ```
+
+## The weightless-app badge
+
+A weightless app is an app built on Archeum. It runs without servers of its
+own: the data people make in it lives on their own phones, and Archeum
+carries it between them. Any weightless app may show the badge. Inside a
+Flutter app, use the SDK's `WeightlessBadge` widget, which also opens the
+sheet that explains the term. These SVGs are for everywhere else: store
+listing graphics, websites, print. Their text is outlined, so they need no
+fonts.
+
+- `stacked`: under a hero image, at the foot of a store screenshot or a
+  landing page.
+- `inline`: one line, in a footer, an about page or beside other badges.
+- `light` on light backgrounds, `dark` on dark ones. `mono-black` and
+  `mono-white` where the gold or a filled badge would clash, and for
+  one-colour print.
+
+Use them as they are: no recolouring, restyling or rewording. They are
+exported from the widget (`make badge-svg` in flutter-sdk), so a change to
+the badge is made there.
 
 Non-brand assets - fonts, generic UI icons, design-source files - live
 in each consumer repo under that repo's own `assets/` directory. This

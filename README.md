@@ -31,12 +31,14 @@ sheet that explains the term. These SVGs are for everywhere else: store
 listing graphics, websites, print. Their text is outlined, so they need no
 fonts.
 
-- `stacked`: under a hero image, at the foot of a store screenshot or a
-  landing page.
-- `inline`: one line, in a footer, an about page or beside other badges.
-- `light` on light backgrounds, `dark` on dark ones. `mono-black` and
-  `mono-white` where the gold or a filled badge would clash, and for
-  one-colour print.
+The badge is one line, "A weightless app · ARCHEUM", for the foot of a store
+screenshot or a landing page, a footer, an about page or a row of other
+badges. Pick the file by what it sits on:
+
+- `weightless-badge-light.svg` on light backgrounds,
+  `weightless-badge-dark.svg` on dark ones.
+- `weightless-badge-mono-black.svg` and `weightless-badge-mono-white.svg`
+  where the gold or a filled badge would clash, and for one-colour print.
 
 Use them as they are: no recolouring, restyling or rewording. They are
 exported from the widget (`make badge-svg` in flutter-sdk), so a change to

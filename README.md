@@ -12,7 +12,7 @@ future third-party tools that want to reference the marks correctly).
 ```
 banners/         Archeum brand banners (hero images, repo headers).
 logos/           Archeum logo variants (the gold circle with the A, colour
-                 themes) and the Archon currency logo.
+                 themes) and Archon's mark (below).
 apps/archeum/    Archeum app-specific brand: launcher icon layers,
                  in-app logo, banner.
 apps/social/     Social app-specific brand: the cyan sphere icon and its
@@ -41,6 +41,18 @@ fonts.
 Use them as they are: no recolouring, restyling or rewording. They are
 exported from the widget (`make badge-svg` in flutter-sdk), so a change to
 the badge is made there.
+
+## Archon's mark
+
+Archon, the currency, has a mark of its own: the A of the Archeum logo and
+the arc between its legs, in the same gold. It goes beside an amount of
+Archon or the word Archon, wherever an app shows one. Flutter apps draw it
+with the SDK's `ArchonMark` widget. The files in `logos/` are for
+everything else: `archon_mark.svg` for the web and print, the
+`archon_mark_<size>.png` files (20, 30 and 42 dp, each at 1x, 2x and 3x)
+for native screens and listings, and `archon_mark.png` (256 px) for the
+Archeum app's native approval sheet. They are exported from the widget
+(`make archon-mark` in flutter-sdk).
 
 Non-brand assets (fonts, generic UI icons, design-source files) live
 in each consumer repo under that repo's own `assets/` directory. This

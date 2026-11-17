@@ -24,7 +24,7 @@ badges/          The weightless-app badge as SVG (below).
 ## The weightless-app badge
 
 A weightless app is an app built on Archeum. It runs without servers of its
-own: the data people make in it lives on their own phones, and Archeum
+own: the data people make in it lives on their own devices, and Archeum
 carries it between them. Any weightless app may show the badge. Inside a
 Flutter app, use the SDK's `WeightlessBadge` widget, which also opens the
 sheet that explains the term. These SVGs are for everywhere else: store

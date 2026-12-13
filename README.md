@@ -18,6 +18,11 @@ apps/archeum/    Archeum app-specific brand: launcher icon layers,
 apps/social/     Social app-specific brand: the cyan sphere icon and its
                  variants (grayscale / monochrome / nobg / glow / padded),
                  plus the Social wordmark and hover states.
+apps/social/app/ The three pictures the Social app ships, at the size it draws
+                 them: the app bar's mark, the icon the Archeum app lists Social
+                 by, and the sign-in screen's still orb. Made from
+                 `grayscale_nobg.png`, `icon.png`, and `social_hover_gs.png`: make
+                 them again when one of those changes.
 badges/          The weightless-app badge as SVG (below).
 ```
 

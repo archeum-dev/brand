@@ -9,7 +9,7 @@ Every image, icon, logo, banner, and wordmark in this repository is a
 
 - The Archeum name, the Archeum logo (the gold circle with the A, and
   the ARCHEUM wordmark), and every variant in `logos/` and `banners/`.
-- Archon's mark (the A with the arc between its legs) in `logos/`.
+- Arc's mark (the A with the arc between its legs) in `logos/`.
 - The weightless-app badge in `badges/`.
 - The Archeum app's launcher icon, in-app logo and banner in
   `apps/archeum/`.

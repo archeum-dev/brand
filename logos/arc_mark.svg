@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="Arc">
+<title>Arc</title>
+<defs><linearGradient id="arc-mark-gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="100"><stop offset="0" stop-color="#ebc55c"/><stop offset="0.5" stop-color="#c79233"/><stop offset="1" stop-color="#8e570f"/></linearGradient></defs>
+<path fill-rule="evenodd" fill="url(#arc-mark-gold)" d="M50 0L4.144 79.425A61.387 61.387 0 0 0 13.074 87.653L50 23.696L86.926 87.653A61.387 61.387 0 0 0 95.856 79.425L50 0ZM19.12 91.668A61.387 61.387 0 0 0 80.88 91.668L75.385 82.152A50.399 50.399 0 0 1 24.615 82.152L19.12 91.668Z"/>
+</svg>

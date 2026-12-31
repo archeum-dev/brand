@@ -14,7 +14,9 @@ banners/         Archeum brand banners (hero images, repo headers).
 logos/           Archeum logo variants (the gold circle with the A, colour
                  themes) and Arc's mark (below).
 apps/archeum/    Archeum app-specific brand: launcher icon layers,
-                 in-app logo, banner.
+                 in-app logo, banner, and `words.png`, the word ARCHEUM lit and
+                 edged as the mark is. `tool/archeum_words.py` makes it from
+                 `logo_master_4096.png`: make it again when the mark changes.
 apps/social/     Social app-specific brand: the cyan sphere icon and its
                  variants (grayscale / monochrome / nobg / glow / padded),
                  plus the Social wordmark and hover states.

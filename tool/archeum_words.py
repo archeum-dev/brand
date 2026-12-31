@@ -6,8 +6,8 @@ the two meet. Every colour is measured from the mark's 4096 px master.
       ../app/assets/fonts/Outfit-Variable.ttf apps/archeum/words.png
 
 The font is Outfit, which the Archeum app ships. Needs numpy, scipy, and Pillow.
-The picture has no shadow: whoever draws it adds one or doesn't. Drawn 264 dp wide
-it is the size of the word set in Outfit at 42.
+The word stands over a faint shadow, which reaches into the margin round it. Drawn
+with the word itself 264 dp wide, it is the size of the word set in Outfit at 42.
 """
 import math, sys
 import numpy as np
@@ -88,6 +88,14 @@ a = m[..., None]
 pre = np.dstack([rgb * a, m * 255])
 P = [Image.fromarray(pre[..., i].astype(np.float32), 'F').resize((W // SS, H // SS), Image.LANCZOS) for i in range(4)]
 P = np.stack([np.asarray(p) for p in P], -1); A = np.clip(P[..., 3:], 0, 255)
-res = np.dstack([np.clip(P[..., :3] / np.maximum(A / 255, 1e-3), 0, 255), A]).astype(np.uint8)
+
+# ---- the shadow, straight down ----------------------------------------------
+SHADE, BLUR, DROP, MARGIN = .2, 5 * PX, round(4 * PX), round(20 * PX)
+word = P.shape[1], P.shape[0]
+P = np.pad(np.dstack([np.minimum(P[..., :3], A), A]), ((MARGIN, MARGIN), (MARGIN, MARGIN), (0, 0)))
+P = np.maximum(P, 0); A = P[..., 3:]
+shadow = nd.gaussian_filter(np.roll(A[..., 0], DROP, 0), BLUR)[..., None] * SHADE
+over = A + shadow * (1 - A / 255)
+res = np.dstack([np.clip(P[..., :3] / np.maximum(over / 255, 1e-3), 0, 255), over]).round().astype(np.uint8)
 Image.fromarray(res, 'RGBA').save(out, optimize=True)
-print(out, res.shape, 'dp', res.shape[1] / PX, res.shape[0] / PX)
+print(out, res.shape[1::-1], 'word', word, 'margin', MARGIN)

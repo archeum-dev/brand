@@ -54,7 +54,7 @@ the badge is made there.
 
 ## Arc's mark
 
-Arc, the currency, has a mark of its own: the A of the Archeum logo and
+Arc, the currency, has a separate mark: the A of the Archeum logo and
 the arc between its legs, in the same gold. It goes beside an amount of
 Arc or the word Arc, wherever an app shows one. Flutter apps draw it
 with the SDK's `ArcMark` widget. The files in `logos/` are for
